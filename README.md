@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tax Lawyers - Professional Tax Advisory Website
+
+A modern, responsive website for a tax law firm specializing in international taxation, tax disputes, tax planning, compliance, and consultations. Built with cutting-edge web technologies for an optimal user experience.
+
+## About
+
+## Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org) - React framework with server-side rendering and static generation
+- **Language**: [TypeScript](https://www.typescriptlang.org) - Type-safe JavaScript
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com) - Utility-first CSS framework
+- **UI Components**: [Lucide React](https://lucide.dev) - Beautiful icon library
+- **Code Quality**: [ESLint 9](https://eslint.org) - JavaScript linter
+
+## Project Structure
+
+```
+.
+├── app/
+│   ├── component/           # Reusable React components
+│   │   ├── HeroSection.tsx   # Hero banner with call-to-action
+│   │   └── Navbar.tsx        # Navigation bar
+│   ├── layout.tsx            # Root layout component
+│   ├── page.tsx              # Home page
+│   └── globals.css           # Global styles
+├── public/                   # Static assets (images, etc.)
+├── package.json              # Dependencies and scripts
+├── tsconfig.json             # TypeScript configuration
+├── next.config.ts            # Next.js configuration
+├── tailwind.config.ts        # Tailwind CSS configuration
+└── eslint.config.mjs         # ESLint configuration
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone or navigate to the project directory
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+### Development
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the site. The page will automatically update as you make changes to files in the `app/` directory.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Building for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build the project for production:
+
+```bash
+npm run build
+```
+
+Start the production server:
+
+```bash
+npm start
+```
+
+## Features
+
+- ✨ Responsive design for mobile, tablet, and desktop
+- 🎨 Modern UI with Tailwind CSS styling
+- ⚡ Fast performance with Next.js optimization
+- 🔒 Type-safe development with TypeScript
+- 📱 Mobile-first approach
+- 🚀 SEO-friendly server-side rendering
+
+## Available npm Scripts
+
+| Script          | Description                                       |
+| --------------- | ------------------------------------------------- |
+| `npm run dev`   | Start development server at http://localhost:3000 |
+| `npm run build` | Build optimized production bundle                 |
+| `npm start`     | Start production server                           |
+| `npm run lint`  | Run ESLint to check code quality                  |
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js Documentation](https://nextjs.org/docs) - Learn about Next.js features and API
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs) - Utility-first CSS framework guide
+- [TypeScript Handbook](https://www.typescriptlang.org/docs) - TypeScript documentation
